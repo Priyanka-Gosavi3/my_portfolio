@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Priyanka-Gosavi3/my_portfolio/static/css/main.bf538fe7.css",
+    "main.js": "/Priyanka-Gosavi3/my_portfolio/static/js/main.566e744d.js",
+    "index.html": "/Priyanka-Gosavi3/my_portfolio/index.html",
+    "main.bf538fe7.css.map": "/Priyanka-Gosavi3/my_portfolio/static/css/main.bf538fe7.css.map",
+    "main.566e744d.js.map": "/Priyanka-Gosavi3/my_portfolio/static/js/main.566e744d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bf538fe7.css",
+    "static/js/main.566e744d.js"
+  ]
+}
